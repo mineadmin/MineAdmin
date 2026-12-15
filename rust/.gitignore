@@ -1,0 +1,30 @@
+*.log
+.DS_Store
+.env
+.env.backup
+.env.production
+/.cargo/config.local.toml
+/.codex
+/.cursor/
+/.idea
+/.nova
+/.vite
+/.vscode
+/.zed
+/bootstrap/ssr
+/node_modules
+/public/build
+/public/hot
+/storage/framework/sessions/
+/target
+Thumbs.db
+
+# Keep all local secret environment variants out of version control.
+.env.*
+!.env.example
+
+# Override inherited PHP repository ignores for Rust application sources.
+!/public/
+!/public/**
+!/package-lock.json
+!/Cargo.lock

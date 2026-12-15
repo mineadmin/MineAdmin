@@ -1,9 +1,8 @@
-**
-!app/
-!bin/
-!config/
-!databases/
-!plugin/
-!storage/
-!composer.*
+# Rust/frontend project. Do not include secrets or generated files.
+.git
+.env
+.env.*
 !.env.example
+node_modules
+target
+public/build

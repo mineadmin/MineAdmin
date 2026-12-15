@@ -1,4 +1,7 @@
-/.github export-ignore
-/.tmp export-ignore
-SECURITY.md export-ignore
-CONTRIBUTING.md export-ignore
+* text=auto eol=lf
+
+*.css diff=css
+*.html diff=html
+*.md diff=markdown
+*.rs diff=rust
+Cargo.lock -diff

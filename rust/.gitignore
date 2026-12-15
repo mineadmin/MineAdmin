@@ -28,3 +28,7 @@ Thumbs.db
 !/public/**
 !/package-lock.json
 !/Cargo.lock
+
+# Re-exclude generated public artifacts after source unignore rules.
+/public/build/
+/public/hot
